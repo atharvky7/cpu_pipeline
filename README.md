@@ -267,5 +267,4 @@ This project demonstrates practical knowledge of:
 * Simulation and verification in Vivado
 * Memory-mapped CPU design
 
-Such a project is commonly used in Computer Architecture and VLSI courses and is excellent for showcasing Verilog skills in technical interviews or engineering portfolios.
 
